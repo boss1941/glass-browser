@@ -19,6 +19,8 @@ Glass Browser embraces simplicity, transparency, and visual consistency.
 
 Every interface element is designed to feel lightweight and unobtrusive, using depth and translucency to create a cohesive browsing experience.
 
+<img width="1439" height="899" alt="image" src="https://github.com/user-attachments/assets/b0b32f3f-45bc-41c7-aaf3-7c8479f90577" />
+
 ## 🚀 Project Vision
 
 The goal of Glass Browser is to explore modern interface design and deliver a visually distinctive browsing experience that combines aesthetics, practical functionality, and integrated content blocking.
