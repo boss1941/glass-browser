@@ -27,7 +27,9 @@ The goal of Glass Browser is to explore modern interface design and deliver a vi
 
 ## 🛠️ Project Status
 
-Glass Browser is an independent **hobby project**, developed out of personal interest in browser design, modern UI concepts, and desktop software development.
+Glass Browser is an independent hobby project, developed out of personal interest in browser design, modern UI concepts, and desktop software development.
+
+The application is built using Electron, with JavaScript powering some of its interface elements. Vulkan is used as the default rendering backend.
 
 It is a work in progress, and features, interface elements, and functionality may evolve over time. Contributions, suggestions, and feedback are welcome.
 
