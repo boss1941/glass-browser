@@ -8,7 +8,6 @@ A modern web browser for Windows featuring a refined **Liquid Glass** interface,
 - **Modern Tab Management** – Clean and intuitive tab navigation.
 - **Chrome Extension Support** – Allows the use of chrome extensions natively.
 - **Minimalist Toolbar** – Essential navigation controls with an uncluttered layout.
-- **Windows Integration** – Designed to complement the Windows desktop environment.
 
 ## 🎨 Interface
 
