@@ -14,8 +14,7 @@ A modern web browser for Windows featuring a refined **Liquid Glass** interface,
 
 Glass Browser focuses on simplicity, transparency, and visual consistency, creating a clean browsing experience without unnecessary visual clutter.
 
-<img width="1281" height="766" alt="image" src="https://github.com/user-attachments/assets/209b45ef-94a5-487f-a35b-d54f0cfa8c01" />
-
+<img width="1194" height="737" alt="image" src="https://github.com/user-attachments/assets/10623824-53d7-44a0-9fe8-d52fcad1ee81" />
 
 ## 🛠️ Project Status
 
